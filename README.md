@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-chai-o-chai
-chai-o-chai by Mubashir khan
+# chai-o-chai
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/chai-o-chai/
